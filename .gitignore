@@ -12,6 +12,7 @@ logs/
 *.gz
 .env
 .env.*
+!.env.example
 *.local
 *.p12
 *.pem
